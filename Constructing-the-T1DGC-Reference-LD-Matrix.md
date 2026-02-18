@@ -142,4 +142,4 @@ Consequently, the following 5 files are prepared for use as SUM2HLA inputs:
 
 You can simply plug the output prefix `SUM2HLA.T1DGC_REF.hg19.SNP+HLA` (or your specific prefix) into the `--ref` argument of SUM2HLA.
 
-To facilitate validation of this process, we have uploaded the bim file of the preprocessed T1DGC genotype data used in the main analysis of our paper: `T1DGC_prepr/REF_T1DGC.hg19.SNP+HLA.bim`.
+To facilitate validation of this process, we have uploaded the bim file of the preprocessed T1DGC genotype data used in the main analysis of our paper: `T1DGC_prepr/SUM2HLA.T1DGC_REF.hg19.SNP+HLA.bim`.
